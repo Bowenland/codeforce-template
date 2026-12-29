@@ -6,7 +6,7 @@ with open("template.cpp", "r", encoding="utf-8") as f:
 data = {
     "suggestions": [
         {
-            "label": "mytemplate",
+            "label": "mikusama",
             "kind": 1,
             "detail": "C++竞赛模板",
             "insertText": code
